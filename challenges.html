@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    main{
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges</p>
+
+    <main style="width: 90%;">
+        <!-- <section id="activity1" style="display: flex; flex-direction: column; align-items: center;">
+            <h2>Challenge 1</h2>
+            <p style="font-size: 1.2rem;">
+                You will create a simple ATM system where you can:
+                <br>
+                1) Checking your account balance<br>
+                2) Deposit money into your account.<br>
+                3) Withdraw money from your account.<br><br>
+                You will start with an initial balance of 50,000.
+
+<br><br><b>The program will show you a menu with options to:</b>
+<br>  1) Check balance<br>
+2) Deposit money<br>
+3) Withdraw money<br>
+4) Exit the program<br><br>
+The program will continue showing the menu until you choose to exit.
+
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn1">Show Code</button>
+            <img src="./images/image14.png" class="answer-img" id="answer-img1" alt="ATM Simulation example" style="width: 100%;">
+            <img src="./images/image15.png" class="answer-img" id="answer-img3" alt="ATM Simulation example" style="width: 100%;">
+
+        </section> -->
+    
+        <section id="activity2">
+            <h2>Challenge 1</h2>
+            <p style="font-size: 1.2rem;">
+                Write a program to perform the following mathematical operations:<br>
+                1)Factorial of a number.
+               <br><br>
+                The factorial of a number is the product of all positive integers from 1 up to that number. 
+                <br>For example, the factorial of 5 (written as 5!) is:
+                <br>
+                5! = 5 × 4 × 3 × 2 × 1 = 120.
+                <br>
+                The factorial of 0 is 1.
+                <br><br>
+                2)Square root of a number.
+                <br><br>
+                3)Check if the number is palindrome or not.
+                <br><br>
+                Create a function for each operation.
+                
+            </p>
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/1.png" class="answer-img" id="answer-img8" alt="ATM Simulation example" style="width: 45%;">
+            <img src="./images/2.png" class="answer-img" id="answer-img9" alt="ATM Simulation example" style="width: 45%;">
+           
+        </section>
+
+        
+    </main>
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+
+    <script>
+      
+
+        document.getElementById('show-answer-btn2').addEventListener('click', function() {
+            var img1 = document.getElementById('answer-img8');
+        var img3 = document.getElementById('answer-img9');
+        
+        if (img1.style.display === 'none' || img1.style.display === '') {
+            img1.style.display = 'block';
+            img3.style.display = 'block'; // Show answer-img3 as well
+            this.textContent = 'Hide Answer';
+        } else {
+            img1.style.display = 'none';
+            img3.style.display = 'none'; // Hide answer-img3 as well
+            this.textContent = 'Show Answer';
+        }
+        });
+    
+       
+
+        
+
+    </script>
+
+</body>
+</html>
